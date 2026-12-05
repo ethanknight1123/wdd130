@@ -1,9 +1,22 @@
 
+@font-face {
+  font-family: Trajan-Pro; /* set name */
+  src: url(../fonts/Trajan\ Pro\ Regular.ttf); /* url of the font */
+}
+@font-face {
+  font-family: Perpetua; /* set name */
+  src: url(../fonts/Perpetua.ttf); /* url of the font */
+}
+
 body {
   background: linear-gradient(to left, black, #23325c , #416aaf , #23325c , black );
   color: white;
   padding: 0;
   margin: 0;
+}
+p, a, td {
+  font-family: Perpetua;
+  font-size: 30px;
 }
 
 body main .text-link {
@@ -12,6 +25,10 @@ body main .text-link {
   color: #416aaf;
 }
 
+h1 {
+  font-family: Trajan-Pro;
+  font-size: 60px;
+}
 
 nav {
   background: radial-gradient(#416aaf 1%, #23325c 40%, black);
@@ -27,6 +44,8 @@ nav a {
   color: white;
   text-decoration: none;
   padding: 10px;
+  font-family: Trajan-Pro;
+  font-size: 20px;
 }
 nav a:hover {
   background: radial-gradient(rgba(209, 250, 229, .5), rgba(0,0,0,0));
@@ -36,13 +55,9 @@ nav a:hover {
   height: 50px;
 }
 
-#loadout {
-  border: 1px solid black;
-  width: 70%;
-}
-
 #alphabetical .charms img {
-  width: 40%;
+  width: 50%;
+  align-self: center;
 }
 #alphabetical a {
   display: grid;
@@ -62,6 +77,9 @@ nav a:hover {
   text-align: center;
 }
 
+#home h1 {
+  font-size: 50px;
+}
 #charm-menu {
   display: grid;
   grid-template-columns: repeat(21, 1fr);
@@ -223,6 +241,7 @@ footer * {
   width: 100%;
   color: white;
   text-decoration: none;
+  align-items: center;
 }
 
 footer a {
@@ -245,8 +264,13 @@ footer a:hover {
   padding: 20px;
 }
 
-@media screen and (max-width: 900px) {
+@media screen and (max-width: 1050px) {
     footer{
+      flex-flow: column;
+    }
+}
+@media screen and (max-width: 550px) {
+    nav{
       flex-flow: column;
     }
 }

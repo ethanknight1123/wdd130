@@ -22,7 +22,7 @@ p, a, td {
 body main .text-link {
   padding: 0px;
   margin: 0px;
-  color: #416aaf;
+  color: #23325c;
 }
 
 h1 {
@@ -174,10 +174,10 @@ nav a:hover {
   justify-self: center;
   margin: 0px;
   border: solid 3px black;
-  margin-top: 0px;
   width: 60.66666%;
   background-color: rgba(0, 0, 0, .5);
   border-collapse: collapse;
+  height: 10px;
 }
 .statistics td {
   border: solid 3px black;
@@ -186,7 +186,7 @@ nav a:hover {
 }
 
 
-.big-image, .top-image, .bottom-image{
+.big-image, .top-image, .bottom-image, .middle-image {
   width: 20%;
   margin: auto;
   margin-bottom: 0px;
@@ -198,7 +198,7 @@ nav a:hover {
   border-bottom: none;
 }
 
-#unbreakable img {
+.multiple-images img {
   background-color: rgba(0, 0, 0, 0);
   border-radius: 0px;
   border: none;
@@ -210,11 +210,16 @@ nav a:hover {
   padding-bottom: 10px !important;
 }
 
+.middle-image {
+  padding-bottom: 10px !important;
+  padding-top: 0px !important;
+}
+
 .bottom-image {
   padding-top: 0px !important;
 }
 
-.two-images {
+.multiple-images {
   background-color: rgba(0, 0, 0, .5);
   border-top-left-radius: 5%;
   border-top-right-radius: 5%;
@@ -224,6 +229,10 @@ nav a:hover {
   margin: auto;
   padding: 0px;
 
+}
+
+#kingsoul-left, #kingsoul-right {
+  width: 14%;
 }
 
 footer {
